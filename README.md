@@ -1,4 +1,6 @@
 📊 E-commerce Delivery Performance & Customer Satisfaction Dashboard
+## 📊 Dashboard Preview
+![Dashboard Sc](Dashboard Sc.jpeg)
 
 📌 Project Overview
 This project analyzes the relationship between delivery performance and customer satisfaction using an e-commerce dataset.
